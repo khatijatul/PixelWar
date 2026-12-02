@@ -1,0 +1,5 @@
+Arrow keys/WASD: move | Space: fire | P: pause/resume | Enter: start/restart
+L: leaderboard | G: graphics lab | 1/2/3: difficulty | Esc: menu
+R: register | I: login | P (menu): profile | O: logout
+Registration/login: Tab switches fields, Backspace deletes, Enter submits, Esc returns to menu.
+Guest mode: press Enter from the menu without logging in.
